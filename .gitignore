@@ -1,0 +1,68 @@
+# ============================
+# Python
+# ============================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pkl
+*.pickle
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# ============================
+# PyTorch / Training
+# ============================
+# Model checkpoints
+*.pth
+*.pt
+*.ckpt
+
+# TensorBoard logs
+runs/
+
+# Output directory
+output/
+logs/
+
+# ============================
+# Data
+# ============================
+data/
+datasets/
+*.zip
+*.tar
+*.tar.gz
+
+# ============================
+# OS / Editor Files
+# ============================
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# VSCode
+.vscode/
+
+# PyCharm / JetBrains
+.idea/
+
+# ============================
+# Cache
+# ============================
+.cache/
+.tmp/
+temp/
+tmp/
+
+*.log
+*.pbs
